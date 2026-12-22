@@ -16,7 +16,6 @@ let package = Package(
                     "Makefile",
                     "binding.gyp",
                     "bindings/c",
-                    "bindings/go",
                     "bindings/node",
                     "bindings/python",
                     "bindings/rust",
